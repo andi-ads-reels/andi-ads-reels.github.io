@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>القوالب الجديدة</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#e9e5db;color:#25221c;font-family:Arial,sans-serif}main{max-width:1100px;margin:auto;padding:18px 14px 40px}h1{font-size:20px;margin:0 0 4px}p.s{font-size:12px;color:#726a5c;margin:0 0 14px}.chips{display:flex;flex-wrap:wrap;gap:7px;direction:ltr;margin-bottom:14px}.chips button{font:inherit;font-size:12px;border:1px solid #d5cdbd;background:#f8f5ed;padding:9px 13px;border-radius:10px;cursor:pointer;color:#574a35}.chips button[aria-selected=true]{background:#29241c;color:#fff;border-color:#29241c}#wrap{display:flex;justify-content:center}#frame{background:#000;border-radius:14px;overflow:hidden;box-shadow:0 18px 65px #40341d22;width:100%}.bar{display:flex;gap:8px;align-items:center;margin-top:12px;direction:ltr}.bar button{font:inherit;font-size:13px;border:0;border-radius:8px;background:#25221c;color:#fff;padding:9px 15px;cursor:pointer}.bar button.sec{background:#f9f7f0;color:#25221c}.bar button:disabled{opacity:.4}#seek{flex:1;accent-color:#a75b13}#time{font-size:12px;font-variant-numeric:tabular-nums;min-width:80px;text-align:right}#st{font-size:13px;margin:8px 0;direction:ltr}.d{font-size:12px;color:#786f60;margin-top:10px;direction:ltr}</style></head><body><main>
+<h1>القوالب الجديدة · New templates</h1><p class="s">عشرة قوالب جديدة، كل واحد بنفس أسلوب وحركة قالب من قوالب المهارة لكن بفكرة وموضوع مختلفين. لكل واحد تشغيل وشريط زمني وملف CREDITS.</p>
+<div class="chips" id="chips"></div>
+<div id="wrap"><div id="frame"></div></div>
+<div id="st">Loading…</div>
+<div class="bar"><button id="play" disabled>Play</button><button id="reset" class="sec" disabled>From start</button><input id="seek" type="range" min="0" max="1000" value="0"><span id="time">0.0 s</span></div>
+<div class="d" id="desc"></div>
+</main>
+<script type="module">
+import{Flow,loadFonts}from'../templates/engine/flow.js';
+const items=[['tidepool','Tidepool','SaaS UI · 16:9 · style of 220'],['cold-chain','Cold Chain','SaaS · 16:9 · style of 030'],['bakery-rush','Bakery Rush','SaaS · 16:9 · style of 121'],['study-pods','Study Pods','Explainer · 16:9 · style of 051'],['night-train','Night Train','Cards · 9:16 · style of 065'],['slow-coffee','Slow Coffee','Photo pill · 4:5 · style of 083'],['jazz-is-math','Jazz Is Math','Editorial collage · 9:16 · style of 252'],['sea-reader','Sea Reader','Arabic documentary · 9:16 · style of x04'],['spice-road','Spice Road','Collage story · 16:9 · style of x06'],['pitch-reel','Pitch Reel','Speaker reel · 9:16 · style of reel']];
+const id=(location.hash||'#tidepool').slice(1);const cur=items.find(i=>i[0]===id)||items[0];
+const chips=document.getElementById('chips');
+for(const it of items){const b=document.createElement('button');b.textContent=it[1];b.setAttribute('aria-selected',String(it===cur));b.onclick=()=>{location.hash=it[0];location.reload()};chips.append(b)}
+document.getElementById('desc').innerHTML=cur[1]+' — '+cur[2]+' · <a href="./'+cur[0]+'/CREDITS.md" target="_blank">CREDITS</a> · <a href="./'+cur[0]+'/">direct</a> · <a href="./'+cur[0]+'/scene.json" download>JSON</a>';
+const scene=await(await fetch('./'+cur[0]+'/scene.json')).json();
+const W=scene.meta?.width||1920,H=scene.meta?.height||1080;
+const fr=document.getElementById('frame');const maxH=Math.min(innerHeight*0.72,900);const w=Math.min(fr.parentElement.clientWidth,maxH*W/H);fr.style.width=w+'px';fr.style.aspectRatio=W+'/'+H;
+try{await loadFonts(scene)}catch(e){}
+const f=new Flow(fr,scene,{mode:'preview',baseUrl:new URL('./'+cur[0]+'/',location.href).href});window.__flow=f;await f.ready();
+const $=x=>document.getElementById(x);
+f.onTime=t=>{$('seek').value=String(Math.round(t/f.duration*1000));$('time').textContent=(t/1000).toFixed(1)+' / '+(f.duration/1000).toFixed(1)+' s';if(t>=f.duration&&f.playing){f.pause();$('play').textContent='Play again'}};
+$('play').onclick=()=>{if(f.playing){f.pause();$('play').textContent='Play'}else{if(f.t>=f.duration)f.t=0;f.play();$('play').textContent='Pause'}};
+$('reset').onclick=async()=>{f.pause();f.t=0;await f.renderAt(0);f.onTime(0);$('play').textContent='Play'};
+$('seek').oninput=async()=>{f.pause();$('play').textContent='Play';f.t=+$('seek').value/1000*f.duration;await f.renderAt(f.t);f.onTime(f.t)};
+await f.renderAt(0);f.onTime(0);window.__ready=true;$('st').remove();$('play').disabled=false;$('reset').disabled=false;
+</script></body></html>

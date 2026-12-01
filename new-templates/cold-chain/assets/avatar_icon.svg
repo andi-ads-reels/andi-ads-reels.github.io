@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160"><defs>
+<radialGradient id="w" cx="40%" cy="30%" r="75%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE5F7"/></radialGradient>
+<clipPath id="c"><circle cx="80" cy="80" r="62"/></clipPath></defs>
+<circle cx="80" cy="80" r="78" fill="#1E7FA8" opacity=".55"/><circle cx="80" cy="80" r="66" fill="none" stroke="#5FD6FF" stroke-width="4"/>
+<circle cx="80" cy="80" r="62" fill="url(#w)"/><g clip-path="url(#c)">
+<path d="M30 150 Q30 104 80 104 Q130 104 130 150 Z" fill="#AFE7FA"/>
+<path d="M36 150 Q36 112 80 112 Q124 112 124 150" fill="none" stroke="#3BC0F0" stroke-width="7"/></g>
+<circle cx="80" cy="66" r="22" fill="none" stroke="#3BC0F0" stroke-width="7"/></svg>
