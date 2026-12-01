@@ -1,0 +1,1 @@
+Satr is a fictional product concept. Concept editor screenshots and the document/desk photos in this folder were authored or generated locally for this film, not footage of a real product. Manrope font files supplied in the user project. No stock photography, real brand logos, audio or 3D assets. All screen motion and text timing are in scene.json.
