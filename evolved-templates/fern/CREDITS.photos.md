@@ -1,4 +1,0 @@
-- `plant1.jpg` — "Fensterblatt (Monstera deliciosa)" by blumenbiene — BY 2.0 — https://www.flickr.com/photos/47439717@N05/6629764665
-- `plant2.jpg` — "To All People Around the World Please send your prayers of love and gratitude to water at the nuclear plants in Fukushima, Japan! 31.03.2011 till April 10th 12h noon in your time zone every day" by Cornelia Kopp — BY 2.0 — https://www.flickr.com/photos/14111752@N07/5574352023
-- `plant3.jpg` — "letting in the light" by jenny downing — BY 2.0 — https://www.flickr.com/photos/7941044@N06/5128012911
-- `plant4.jpg` — "Even insectivorous plants have a heart" by kaibara87 — BY 2.0 — https://www.flickr.com/photos/34745138@N00/2387326874

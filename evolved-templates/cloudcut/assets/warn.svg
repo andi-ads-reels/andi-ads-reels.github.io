@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 120 112"><defs>
-<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A90"/><stop offset="1" stop-color="#E02E4C"/></linearGradient>
-<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter></defs>
-<path d="M40 6 Q44 0 48 6 L78 60 Q81 68 72 68 L8 68 Q-1 68 2 60 Z" fill="#FF3355" opacity=".7" filter="url(#b)"/>
-<path d="M34 8 Q40 -1 46 8 L78 62 Q82 70 73 70 L7 70 Q-2 70 2 62 Z" fill="url(#g)"/>
-<path d="M34 10 Q40 2 46 10 L52 21 Q40 16 28 21 Z" fill="#fff" opacity=".25"/>
-<rect x="36" y="22" width="8" height="28" rx="4" fill="#fff"/><circle cx="40" cy="59" r="4.6" fill="#fff"/></svg>

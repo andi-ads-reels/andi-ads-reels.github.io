@@ -1,6 +1,0 @@
-- `dc1.jpg` — "None" by None — CC0 1.0 — https://www.rawpixel.com/image/5948560/free-public-domain-cc0-photo
-- `dc2.jpg` — "8.5.2010 alt photo <corporate paranoia>" by Phil Roeder — BY 2.0 — https://www.flickr.com/photos/88876166@N00/4866723761
-- `dc3.jpg` — "The Old Servers" by compujeramey — BY 2.0 — https://www.flickr.com/photos/37171504@N00/22205522
-- `dc4.jpg` — "Racks line" by kewl — BY 2.0 — https://www.flickr.com/photos/58411470@N00/8475764430
-- `dc5.jpg` — "The Known Universe" by Todd Huffman — BY 2.0 — https://www.flickr.com/photos/99287245@N00/2073280535
-- `dc6.jpg` — "Telfort storing internet 2010-04-06_23:29 twitter" by Remko van Dokkum — BY 2.0 — https://www.flickr.com/photos/24034951@N00/4499535348

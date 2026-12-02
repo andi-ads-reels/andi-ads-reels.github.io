@@ -1,2 +1,0 @@
-- `notes.jpg` — "File:Sticky notes on the wall of the Wikimedia Foundation office, 2010-10-26.jpg" by Ragesoss — BY 3.0 — https://commons.wikimedia.org/w/index.php?curid=12023461
-- `desk70.jpg` — "three-headed MacBook 2008" by blakespot — BY 2.0 — https://www.flickr.com/photos/35448539@N00/2968210374

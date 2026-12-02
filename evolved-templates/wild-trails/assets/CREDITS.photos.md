@@ -1,4 +1,0 @@
-- `trail1.jpg` — "Grand Canyon National Park: Climbing Bright Angel Trail 0017" by Grand Canyon NPS — BY 2.0 — https://www.flickr.com/photos/50693818@N08/6924503615
-- `trail2.jpg` — "Chairlift Skilift" by Denis Linine — CC0 1.0 — https://stocksnap.io/photo/chairlift-skilift-GNTYMRZTPF
-- `trail3.jpg` — "After 10km trail, a rest." by Doug Scortegagna — BY 2.0 — https://www.flickr.com/photos/56551021@N06/15753367794
-- `trail1.jpg` — "monkey - Macaco Prego (Cebus apella)" by Barbara Eckstein — BY 2.0 — https://www.flickr.com/photos/12368786@N06/6274241275
