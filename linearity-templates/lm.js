@@ -59,9 +59,9 @@ class LM{
       if(fw){p.setAttribute('fill','#fff')}else{if(n.fill&&typeof n.fill==='object'&&n.fill.stops)p.setAttribute('fill',this.grad(n.fill));else p.setAttribute('fill',n.fill||'none');
       if(n.stroke){this.stroke(p,n.stroke)}}}
     else if(n.k==='i'){const im=mk('image',{href:this.base+n.src,width:n.iw,height:n.ih,preserveAspectRatio:'none'});const t=n.tf;im.setAttribute('transform',`matrix(${t.join(' ')})`);g.appendChild(im);o.im=im}
-    else if(n.k==='t'){const fo=mk('foreignObject',{x:P[0]-n.w/2,y:P[1]-n.h/2,width:Math.max(n.w,2),height:Math.max(n.h,2)});fo.style.overflow='visible';
+    else if(n.k==='t'){const pv=n.pv||[0.5,0.5];const W=n.auto?3000:n.w;const fo=mk('foreignObject',{x:P[0]-W*pv[0],y:P[1]-n.h*pv[1],width:Math.max(W,2),height:Math.max(n.h,2)});fo.style.overflow='visible';
       const div=document.createElement('div');div.style.cssText='width:100%;white-space:pre-wrap;word-break:normal;overflow-wrap:normal;margin:0;line-height:1.15;font-kerning:normal;';
-      div.style.textAlign=['left','center','right','justify'][n.al]||'left';
+      div.style.textAlign=n.auto?(pv[0]==0?'left':pv[0]==1?'right':'center'):(['left','center','right','justify'][n.al]||'left');if(n.auto)div.style.whiteSpace='pre';
       o.div=div;o.spans=[];let pos=0;
       for(const r of n.runs){const sp=document.createElement('span');const f=fontCss(r.f);sp.textContent=r.s;sp.style.cssText=`font-family:${f.fam};font-weight:${f.w};${f.it?'font-style:italic;':''}font-size:${r.z}px;letter-spacing:${r.ls}px;${r.c?'color:'+r.c+';':''}${r.u?'text-decoration:underline;':''}`;div.appendChild(sp);o.spans.push([sp,pos,pos+r.s.length]);pos+=r.s.length}
       fo.appendChild(div);g.appendChild(fo);o.fo=fo}

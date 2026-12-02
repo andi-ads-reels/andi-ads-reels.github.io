@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#888"><div id=g style="display:grid;grid-template-columns:repeat(8,240px);gap:4px"></div><script src="lm.js"></script><script>
+const S=new URLSearchParams(location.search).get('s').split(',');
+(async()=>{const G=document.getElementById('g');for(const s of S){const d=await (await fetch('t/'+s+'/scene.json')).json();for(let i=0;i<8;i++){const c=document.createElement('div');c.style.cssText='width:240px;height:240px;overflow:hidden;background:#fff';const h=document.createElement('div');h.style.width='240px';c.appendChild(h);G.appendChild(c);const p=new LM(h,d,'t/'+s+'/');p.seek(p.total*(i+0.5)/8)}}})()
+</script>
