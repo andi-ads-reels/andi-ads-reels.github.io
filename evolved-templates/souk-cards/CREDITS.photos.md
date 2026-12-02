@@ -1,0 +1,4 @@
+- `souk1.jpg` — "Cones of Spices in the Souks, Kasbah, Marrakesh, Morocco" by Vesna Middelkoop — BY 2.0 — https://www.flickr.com/photos/28506202@N02/4141373575
+- `souk2.jpg` — "beans, some beans!!" by Stuti ~ — BY 2.0 — https://www.flickr.com/photos/14286569@N05/3005044028
+- `souk3.jpg` — "moroccan mint tea" by tristankenney — BY 2.0 — https://www.flickr.com/photos/14764065@N02/4891970819
+- `souk4.jpg` — "Marakech Lanterns" by www.davidrosenphotography.com — BY 2.0 — https://www.flickr.com/photos/91492606@N07/15158470880

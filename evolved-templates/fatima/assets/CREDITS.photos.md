@@ -1,0 +1,4 @@
+- `dough.jpg` — "The Dough" by Didriks — BY 2.0 — https://www.flickr.com/photos/49889671@N03/8632044368
+- `oven.jpg` — "Handmade baguette - IMG_4278" by Nicola since 1972 — BY 2.0 — https://www.flickr.com/photos/15216811@N06/14158739752
+- `handsbread.jpg` — "The fish come in droves!" by shankar s. — BY 2.0 — https://www.flickr.com/photos/77742560@N06/7637255118
+- `bread.jpg` — "Fresh Baked Bread" by arnold | inuyaki — BY 2.0 — https://www.flickr.com/photos/58819758@N00/2152973005

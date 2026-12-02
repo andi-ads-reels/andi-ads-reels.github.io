@@ -1,0 +1,5 @@
+- `clay1.jpg` — "Ceramic Teapot" by A.Davey — BY 2.0 — https://www.flickr.com/photos/40595948@N00/4758165991
+- `clay2.jpg` — "Kellis 2004 (XII)" by isawnyu — BY 2.0 — https://www.flickr.com/photos/34561917@N04/4663345273
+- `clay3.jpg` — "Geoff Eastop, Studio Pottery" by Martin Beek — BY 2.0 — https://www.flickr.com/photos/66122200@N00/2315923113
+- `clay4.jpg` — "Hands" by exfordy — BY 2.0 — https://www.flickr.com/photos/32659528@N00/2711955944
+- `clay4.jpg` — "[0965] Cochylis hybridella" by Bennyboymothman — BY 2.0 — https://www.flickr.com/photos/33398884@N03/19735359020
