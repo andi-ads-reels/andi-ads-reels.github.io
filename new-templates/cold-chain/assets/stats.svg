@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180">
-<rect x="1" y="1" width="438" height="178" rx="26" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
-<rect x="1" y="1" width="438" height="70" rx="26" fill="#fff" fill-opacity=".12"/>
-<text x="30" y="48" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">Cost per lead</text>
-<circle cx="62" cy="110" r="26" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="7"/><circle cx="62" cy="110" r="26" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-dasharray="117.6 163.4" transform="rotate(-90 62 110)"/><text x="104" y="118" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">72%</text>
-<circle cx="252" cy="110" r="26" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="7"/><circle cx="252" cy="110" r="26" fill="none" stroke="#9FE7F5" stroke-width="7" stroke-linecap="round" stroke-dasharray="62.1 163.4" transform="rotate(-90 252 110)"/><text x="294" y="118" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">$1,280</text></svg>

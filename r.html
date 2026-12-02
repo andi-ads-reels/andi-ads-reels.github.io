@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#222"><div id=frame style="background:#000;overflow:hidden"></div>
+<script type=module>
+import{Flow,loadFonts}from'./templates/engine/flow.js';
+const q=new URLSearchParams(location.search);const p=q.get('s');
+const scene=await(await fetch(p+'/scene.json')).json();
+const W=scene.meta.width,H=scene.meta.height;const k=Math.min(1,1000/Math.max(W,H));
+const fr=document.getElementById('frame');fr.style.width=Math.round(W*k)+'px';fr.style.height=Math.round(H*k)+'px';
+try{await Promise.race([loadFonts(scene),new Promise(r=>setTimeout(r,6000))])}catch(e){console.log('fonterr',e.message)}
+console.log('fonts done');
+let f;try{f=new Flow(fr,scene,{mode:'preview',baseUrl:new URL(p+'/',location.href).href})}catch(e){console.log('CTOR',e.message,e.stack.slice(0,400));throw e}window.__flow=f;console.log('built');await Promise.race([f.ready(),new Promise(r=>setTimeout(r,8000))]);console.log('ready');await f.renderAt(0);window.__ready=true;
+</script>
